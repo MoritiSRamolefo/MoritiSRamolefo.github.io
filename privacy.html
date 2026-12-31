@@ -1,32 +1,55 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zevrin Backup - Privacy</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zevrin Backup · Privacy policy</title>
+<meta name="description" content="Privacy policy for Zevrin Backup.">
 <link rel="icon" href="zevrin-logo.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>
-:root{--bg:#0B1220;--card:#111B2E;--line:#4A6FA5;--accent:#7FA7D9;--title:#C9D6E8;--text:#E6ECF5;--dim:#8796AD}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
- background:radial-gradient(circle at 50% 0%,#1A2A47 0%,var(--bg) 60%);color:var(--text);
- font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.card{max-width:560px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;
- padding:36px 32px;box-shadow:0 0 40px rgba(127,167,217,.12)}
-.wolf{width:76px;height:76px;border-radius:18px;display:block}
-.mark{margin:10px 0 2px;font-weight:800;letter-spacing:.32em;font-size:28px;color:var(--title)}
-.sub{margin:0 0 22px;color:var(--accent);letter-spacing:.12em;text-transform:uppercase;font-size:13px}
-p{margin:0 0 14px}
-a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--line)}
-a:hover{color:var(--title)}
-.foot{margin-top:26px;padding-top:16px;border-top:1px solid #1F2E4A;color:var(--dim);font-size:13px}
-</style></head>
-<body><main class="card">
-<img class="wolf" src="zevrin-logo.svg" alt="Zevrin logo">
-<h1 class="mark">ZEVRIN</h1>
-<p class="sub">Privacy policy</p>
-<p>Zevrin Backup is used only by its owner. It asks for one permission: access to the files it creates in the owner's Google Drive (drive.file). It cannot see any other files.</p>
-<p>Backups are encrypted on the owner's computer before upload. No data is shared, sold or sent anywhere else, and no analytics are used.</p>
-<p>Access can be removed at any time at myaccount.google.com/permissions.</p>
-<p><a href="index.html">Back</a></p>
-<p class="foot">Loyal to the pack.</p>
-</main></body></html>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="index.html"><img class="mark" src="zevrin-logo.svg" alt="Zevrin Backup home"></a>
+    <img class="word night" src="zevrin-wordmark-night.svg" alt="Zevrin">
+    <img class="word day" src="zevrin-wordmark-day.svg" alt="Zevrin">
+  </header>
+  <main class="card">
+    <h1>Privacy policy</h1>
+    <p class="meta">Zevrin Backup · last updated 31 December 2026</p>
+
+    <h2>Who uses it</h2>
+    <p>Zevrin Backup is a personal tool used only by its owner. It is not offered to the public.</p>
+
+    <h2>What it can reach in Google</h2>
+    <p>It asks Google for one permission: access to the files it creates itself in the owner's Google Drive (the <em>drive.file</em> scope). It cannot see, open or change any other files in that Drive, and it uses no other Google data.</p>
+
+    <h2>What it stores, and where</h2>
+    <ul>
+      <li>A nightly backup of the owner's assistant, encrypted on the owner's own computer before it leaves it. Only the owner holds the key.</li>
+      <li>The backup goes to the owner's Google Drive, and a second encrypted copy to the owner's own cloud storage. Copies older than 30 days are deleted.</li>
+      <li>Passwords and access keys are removed from the backup before it is encrypted.</li>
+    </ul>
+
+    <h2>Sharing</h2>
+    <p>Nothing is shared, sold or shown to anyone else. There are no adverts, analytics or tracking, and no data is used to train AI models.</p>
+    <p>Zevrin Backup's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>Removing access</h2>
+    <p>The owner can remove Zevrin Backup's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Its backup files stay in Drive until the owner deletes them.</p>
+
+    <h2>Changes and contact</h2>
+    <p>Any change to this policy is published on this page with a new date. Questions go to the owner through <a href="https://github.com/MoritiSRamolefo">github.com/MoritiSRamolefo</a>.</p>
+
+    <div class="links"><a class="pill ghost" href="index.html">Back</a></div>
+  </main>
+  <footer>
+    <p>© 2026 Moriti S. Ramolefo. All rights reserved. · Fonts: Inter and Space Grotesk, <a href="fonts/OFL-Inter.txt">SIL Open Font License</a>.</p>
+  </footer>
+</div>
+</body>
+</html>

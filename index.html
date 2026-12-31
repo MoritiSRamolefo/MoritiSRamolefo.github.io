@@ -1,30 +1,35 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zevrin Backup</title>
+<meta name="description" content="Zevrin Backup: encrypted backups of a personal assistant to its owner's own Google Drive.">
 <link rel="icon" href="zevrin-logo.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>
-:root{--bg:#0B1220;--card:#111B2E;--line:#4A6FA5;--accent:#7FA7D9;--title:#C9D6E8;--text:#E6ECF5;--dim:#8796AD}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
- background:radial-gradient(circle at 50% 0%,#1A2A47 0%,var(--bg) 60%);color:var(--text);
- font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.card{max-width:560px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;
- padding:36px 32px;box-shadow:0 0 40px rgba(127,167,217,.12)}
-.wolf{width:76px;height:76px;border-radius:18px;display:block}
-.mark{margin:10px 0 2px;font-weight:800;letter-spacing:.32em;font-size:28px;color:var(--title)}
-.sub{margin:0 0 22px;color:var(--accent);letter-spacing:.12em;text-transform:uppercase;font-size:13px}
-p{margin:0 0 14px}
-a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--line)}
-a:hover{color:var(--title)}
-.foot{margin-top:26px;padding-top:16px;border-top:1px solid #1F2E4A;color:var(--dim);font-size:13px}
-</style></head>
-<body><main class="card">
-<img class="wolf" src="zevrin-logo.svg" alt="Zevrin logo">
-<h1 class="mark">ZEVRIN</h1>
-<p class="sub">Backup</p>
-<p>A personal tool used only by its owner. It saves encrypted backups of a personal assistant to the owner's own Google Drive.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-<p class="foot">Loyal to the pack.</p>
-</main></body></html>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="mark" src="zevrin-logo.svg" alt="">
+    <img class="word night" src="zevrin-wordmark-night.svg" alt="Zevrin">
+    <img class="word day" src="zevrin-wordmark-day.svg" alt="Zevrin">
+  </header>
+  <main class="card">
+    <h1>Zevrin Backup</h1>
+    <p class="lead">A personal tool, used only by its owner.</p>
+    <p>Zevrin is a personal assistant that runs on its owner's own computer. Zevrin Backup saves an encrypted copy of it every night to the owner's own Google Drive, so it can be restored if the computer is lost.</p>
+    <p>It is not offered to anyone else, and it has no accounts, adverts or tracking.</p>
+    <div class="links">
+      <a class="pill" href="privacy.html">Privacy policy</a>
+    </div>
+  </main>
+  <footer>
+    <p>© 2026 Moriti S. Ramolefo. All rights reserved. · Fonts: Inter and Space Grotesk, <a href="fonts/OFL-Inter.txt">SIL Open Font License</a>.</p>
+  </footer>
+</div>
+</body>
+</html>
